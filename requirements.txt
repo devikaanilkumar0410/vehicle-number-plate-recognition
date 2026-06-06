@@ -1,0 +1,6 @@
+streamlit
+opencv-python
+numpy
+pytesseract
+ultralytics
+mysql-connector-python
